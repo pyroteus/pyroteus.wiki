@@ -3,4 +3,4 @@
 ## Meetings:
 
 * [2023-03-02](https://github.com/pyroteus/pyroteus/wiki/Meeting-2023-03-02)
-* [2023-03-02](https://github.com/pyroteus/pyroteus/wiki/Meeting-2023-03-09)
+* [2023-03-09](https://github.com/pyroteus/pyroteus/wiki/Meeting-2023-03-09)
