@@ -9,4 +9,4 @@
 * [2023-03-30](https://github.com/pyroteus/pyroteus/wiki/Meeting-2023-03-30)
 * [2023-04-13](https://github.com/pyroteus/pyroteus/wiki/Meeting-2023-04-13)
 * [2023-04-21](https://github.com/pyroteus/pyroteus/wiki/Meeting-2023-04-21)
-* [2023-08-03](https://github.com/pyroteus/pyroteus/wiki/Meeting-2023-08-03)
+* [2023-08-03](https://github.com/pyroteus/pyroteus/wiki/Meeting‐2023‐08‐03)
